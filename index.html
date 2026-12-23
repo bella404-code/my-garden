@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>my garden</title>
+<title>my garden</title><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌷</text></svg>">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400&display=swap">
 <style>
 :root{color-scheme:light;--bg:#ACBF60;--ink:#4F4A3F;--paper:#fffdf4;--pink:#f6dde1;
@@ -268,4 +268,4 @@ buildCols();$('#empty').style.display='none';
 (async()=>{try{const old=await store.list();old.forEach(f=>$('#flowers').appendChild(make(f)));flowers=old.concat(flowers);sync()}
   catch(e){$('#empty').style.display='block';$('#empty').textContent='the garden couldn’t load. please refresh.'}})();
 </script></body></html>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌷</text></svg>">
+
